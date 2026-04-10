@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fórmula 1 — El Mundo de la Velocidad</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+  <style>
+.fondo-hero {
+  background-image: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("img/69b7f0f97d9ad.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+</style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════ NAVBAR ═══════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#">
+        <img src="img/png-transparent-2018-fia-formula-one-world-championship-abu-dhabi-grand-prix-mclaren-formula-two-logo-formula-one-logo-angle-text-sport.png" width="100" height="70" class="bg-white p-2 rounded">     F1 World
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#clasificacion">Clasificación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipos">Equipos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pilotos">Pilotos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#calendario">Calendario</a></li>
+          <li class="nav-item"><a class="nav-link" href="#noticias">Noticias</a></li>
+          <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════ HERO ════════════════════════════════════ -->
+  <section id="inicio" class="text-white py-5 fondo-hero">
+    <div class="container py-5 text-center">
+      <span class="badge bg-danger fs-6 mb-3">Temporada 2026</span>
+      <h1 class="display-2 fw-bold mb-3">Fórmula 1</h1>
+      <p class="lead col-lg-7 mx-auto mb-4">
+        La competición de automovilismo más emocionante del planeta. Velocidad, tecnología
+        y adrenalina en los circuitos más icónicos del mundo.
+      </p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="#calendario" class="btn btn-danger btn-lg px-4">
+          <i class="bi bi-calendar3 me-2"></i>Ver Calendario
+        </a>
+        <a href="#clasificacion" class="btn btn-outline-light btn-lg px-4">
+          <i class="bi bi-trophy me-2"></i>Clasificación
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ STATS RÁPIDOS ═══════════════════════════════ -->
+  <section class="bg-danger text-white py-4">
+    <div class="container">
+      <div class="row text-center g-3">
+        <div class="col-6 col-md-3">
+          <h2 class="fw-bold display-5">24</h2>
+          <p class="mb-0">Grandes Premios</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="fw-bold display-5">10</h2>
+          <p class="mb-0">Escuderías</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="fw-bold display-5">20</h2>
+          <p class="mb-0">Pilotos</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="fw-bold display-5">75+</h2>
+          <p class="mb-0">Años de historia</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CLASIFICACIÓN ═══════════════════════════════ -->
+  <section id="clasificacion" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-1">Clasificación de Pilotos</h2>
+      <p class="text-muted mb-4">Campeonato del Mundo 2025 — Posiciones actuales</p>
+
+      <div class="row g-4">
+        <!-- Tabla pilotos -->
+        <div class="col-lg-7">
+          <div class="card shadow-sm h-100">
+            <div class="card-header bg-danger text-white fw-bold">
+              <i class="bi bi-person-fill me-2"></i>Pilotos
+            </div>
+            <div class="card-body p-0">
+              <table class="table table-hover mb-0">
+                <thead class="table-dark">
+                  <tr>
+                    <th>#</th>
+                    <th>Piloto</th>
+                    <th>Escudería</th>
+                    <th class="text-end">Pts</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="badge bg-warning text-dark">1</span></td>
+                    <td class="fw-semibold">Max Verstappen</td>
+                    <td>Red Bull Racing</td>
+                    <td class="text-end fw-bold">77</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td class="fw-semibold">Lando Norris</td>
+                    <td>McLaren</td>
+                    <td class="text-end fw-bold">62</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td class="fw-semibold">Charles Leclerc</td>
+                    <td>Ferrari</td>
+                    <td class="text-end fw-bold">48</td>
+                  </tr>
+                  <tr>
+                    <td>4</td>
+                    <td class="fw-semibold">Lewis Hamilton</td>
+                    <td>Ferrari</td>
+                    <td class="text-end fw-bold">36</td>
+                  </tr>
+                  <tr>
+                    <td>5</td>
+                    <td class="fw-semibold">George Russell</td>
+                    <td>Mercedes</td>
+                    <td class="text-end fw-bold">34</td>
+                  </tr>
+                  <tr>
+                    <td>6</td>
+                    <td class="fw-semibold">Carlos Sainz</td>
+                    <td>Williams</td>
+                    <td class="text-end fw-bold">29</td>
+                  </tr>
+                  <tr>
+                    <td>7</td>
+                    <td class="fw-semibold">Oscar Piastri</td>
+                    <td>McLaren</td>
+                    <td class="text-end fw-bold">28</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabla constructores -->
+        <div class="col-lg-5">
+          <div class="card shadow-sm h-100">
+            <div class="card-header bg-dark text-white fw-bold">
+              <i class="bi bi-tools me-2"></i>Constructores
+            </div>
+            <div class="card-body p-0">
+              <table class="table table-hover mb-0">
+                <thead class="table-dark">
+                  <tr>
+                    <th>#</th>
+                    <th>Equipo</th>
+                    <th class="text-end">Pts</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="badge bg-warning text-dark">1</span></td>
+                    <td class="fw-semibold">Red Bull Racing</td>
+                    <td class="text-end fw-bold">110</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td class="fw-semibold">McLaren</td>
+                    <td class="text-end fw-bold">90</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td class="fw-semibold">Ferrari</td>
+                    <td class="text-end fw-bold">84</td>
+                  </tr>
+                  <tr>
+                    <td>4</td>
+                    <td class="fw-semibold">Mercedes</td>
+                    <td class="text-end fw-bold">56</td>
+                  </tr>
+                  <tr>
+                    <td>5</td>
+                    <td class="fw-semibold">Aston Martin</td>
+                    <td class="text-end fw-bold">22</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════ EQUIPOS ════════════════════════════════════ -->
+  <section id="equipos" class="py-5 bg-white">
+    <div class="container">
+      <h2 class="fw-bold mb-1">Escuderías 2025</h2>
+      <p class="text-muted mb-4">Los 10 equipos que compiten en el campeonato</p>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+
+        <div class="col">
+          <div class="card h-100 border-danger shadow-sm">
+            <div class="card-header bg-danger text-white fw-bold">Ferrari</div>
+            <div class="card-body">
+              <p class="text-muted small">Maranello, Italia · Fundado en 1950</p>
+              <p class="mb-2"><strong>Pilotos:</strong> Charles Leclerc · Lewis Hamilton</p>
+              <p class="mb-0"><strong>Motor:</strong> Ferrari 066/14</p>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <span class="badge bg-warning text-dark">16 campeonatos</span>
+              <span class="text-danger fw-bold">84 pts</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-primary shadow-sm">
+            <div class="card-header bg-primary text-white fw-bold">Red Bull Racing</div>
+            <div class="card-body">
+              <p class="text-muted small">Milton Keynes, UK · Fundado en 2005</p>
+              <p class="mb-2"><strong>Pilotos:</strong> Max Verstappen · Yuki Tsunoda</p>
+              <p class="mb-0"><strong>Motor:</strong> Honda RBPTH002</p>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <span class="badge bg-warning text-dark">6 campeonatos</span>
+              <span class="text-primary fw-bold">110 pts</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-warning shadow-sm">
+            <div class="card-header bg-warning text-dark fw-bold">McLaren</div>
+            <div class="card-body">
+              <p class="text-muted small">Woking, UK · Fundado en 1963</p>
+              <p class="mb-2"><strong>Pilotos:</strong> Lando Norris · Oscar Piastri</p>
+              <p class="mb-0"><strong>Motor:</strong> Mercedes M15</p>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <span class="badge bg-warning text-dark">8 campeonatos</span>
+              <span class="text-warning fw-bold">90 pts</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-secondary text-white fw-bold">Mercedes</div>
+            <div class="card-body">
+              <p class="text-muted small">Brackley, UK · Fundado en 1954</p>
+              <p class="mb-2"><strong>Pilotos:</strong> George Russell · Kimi Antonelli</p>
+              <p class="mb-0"><strong>Motor:</strong> Mercedes M15</p>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <span class="badge bg-warning text-dark">8 campeonatos</span>
+              <span class="text-secondary fw-bold">56 pts</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-success text-white fw-bold">Aston Martin</div>
+            <div class="card-body">
+              <p class="text-muted small">Silverstone, UK · Fundado en 2018</p>
+              <p class="mb-2"><strong>Pilotos:</strong> Fernando Alonso · Lance Stroll</p>
+              <p class="mb-0"><strong>Motor:</strong> Mercedes M15</p>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <span class="badge bg-secondary">0 campeonatos</span>
+              <span class="text-success fw-bold">22 pts</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-info text-white fw-bold">Williams</div>
+            <div class="card-body">
+              <p class="text-muted small">Grove, UK · Fundado en 1977</p>
+              <p class="mb-2"><strong>Pilotos:</strong> Carlos Sainz · Alex Albon</p>
+              <p class="mb-0"><strong>Motor:</strong> Mercedes M15</p>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <span class="badge bg-warning text-dark">7 campeonatos</span>
+              <span class="text-info fw-bold">15 pts</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- ════════════════════════════════ PILOTOS ════════════════════════════════════ -->
+  <section id="pilotos" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-1">Pilotos Destacados</h2>
+      <p class="text-muted mb-4">Los grandes nombres de la parrilla 2025</p>
+
+      <div class="row g-4">
+
+        <div class="col-md-6 col-xl-3">
+          <div class="card text-center h-100 shadow-sm">
+            <div class="card-body">
+              <div class="display-1 mb-3">🏎️</div>
+              <span class="badge bg-primary mb-2">Nº 1</span>
+              <h5 class="card-title fw-bold">Max Verstappen</h5>
+              <p class="text-muted small mb-1">Países Bajos · 27 años</p>
+              <p class="small mb-3">Red Bull Racing</p>
+              <div class="d-flex justify-content-around text-center">
+                <div><div class="fw-bold">4</div><small class="text-muted">Títulos</small></div>
+                <div><div class="fw-bold">62</div><small class="text-muted">Victorias</small></div>
+                <div><div class="fw-bold">107</div><small class="text-muted">Podios</small></div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge bg-warning text-dark">Campeón defensor</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-xl-3">
+          <div class="card text-center h-100 shadow-sm">
+            <div class="card-body">
+              <div class="display-1 mb-3">🏎️</div>
+              <span class="badge bg-danger mb-2">Nº 16</span>
+              <h5 class="card-title fw-bold">Charles Leclerc</h5>
+              <p class="text-muted small mb-1">Mónaco · 27 años</p>
+              <p class="small mb-3">Ferrari</p>
+              <div class="d-flex justify-content-around text-center">
+                <div><div class="fw-bold">0</div><small class="text-muted">Títulos</small></div>
+                <div><div class="fw-bold">8</div><small class="text-muted">Victorias</small></div>
+                <div><div class="fw-bold">41</div><small class="text-muted">Podios</small></div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge bg-danger">Scuderia Ferrari</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-xl-3">
+          <div class="card text-center h-100 shadow-sm">
+            <div class="card-body">
+              <div class="display-1 mb-3">🏎️</div>
+              <span class="badge bg-dark mb-2">Nº 44</span>
+              <h5 class="card-title fw-bold">Lewis Hamilton</h5>
+              <p class="text-muted small mb-1">Reino Unido · 40 años</p>
+              <p class="small mb-3">Ferrari</p>
+              <div class="d-flex justify-content-around text-center">
+                <div><div class="fw-bold">7</div><small class="text-muted">Títulos</small></div>
+                <div><div class="fw-bold">103</div><small class="text-muted">Victorias</small></div>
+                <div><div class="fw-bold">197</div><small class="text-muted">Podios</small></div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge bg-dark">Récord histórico</span>
+            </div>
+          </div>
+        </div>
+         <div class="col-md-6 col-xl-3">
+          <div class="card text-center h-100 shadow-sm">
+            <div class="card-body">
+              <div class="display-1 mb-3">🏎️</div>
+              <span class="badge bg-warning text-dark mb-2">Nº 4</span>
+              <h5 class="card-title fw-bold">Lando Norris</h5>
+              <p class="text-muted small mb-1">Reino Unido · 25 años</p>
+              <p class="small mb-3">McLaren</p>
+              <div class="d-flex justify-content-around text-center">
+                <div><div class="fw-bold">0</div><small class="text-muted">Títulos</small></div>
+                <div><div class="fw-bold">4</div><small class="text-muted">Victorias</small></div>
+                <div><div class="fw-bold">27</div><small class="text-muted">Podios</small></div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge bg-warning text-dark">Papaya Power</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CALENDARIO ══════════════════════════════════ -->
+  <section id="calendario" class="py-5 bg-white">
+    <div class="container">
+      <h2 class="fw-bold mb-1">Calendario 2025</h2>
+      <p class="text-muted mb-4">Próximas carreras de la temporada</p>
+
+      <div class="row g-3">
+
+        <!-- Carrera completada -->
+        <div class="col-12">
+          <div class="card border-success">
+            <div class="card-body d-flex flex-wrap align-items-center gap-3">
+              <span class="badge bg-success fs-6 px-3 py-2">✓ Completada</span>
+              <div>
+                <h6 class="mb-0 fw-bold">GP de Australia</h6>
+                <small class="text-muted">Melbourne · 16 Mar 2025</small>
+              </div>
+              <div class="ms-auto text-end">
+                <small class="text-muted d-block">Ganador</small>
+                <span class="fw-bold">Max Verstappen</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Próxima carrera -->
+        <div class="col-12">
+          <div class="card border-danger border-2">
+            <div class="card-body d-flex flex-wrap align-items-center gap-3">
+              <span class="badge bg-danger fs-6 px-3 py-2">🔴 Próxima</span>
+              <div>
+                <h6 class="mb-0 fw-bold">GP de Baréin</h6>
+                <small class="text-muted">Sakhir · 30 Mar 2025</small>
+              </div>
+              <div class="ms-auto">
+                <span class="badge bg-light text-dark border">Circuito de Baréin · 5.412 km</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Próximas carreras -->
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body d-flex align-items-center gap-3">
+              <div class="text-center px-3">
+                <div class="fw-bold text-danger">13</div>
+                <small class="text-muted">Abr</small>
+              </div>
+              <div>
+                 <h6 class="mb-0 fw-bold">GP de Arabia Saudita</h6>
+                <small class="text-muted">Jeddah Corniche Circuit</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body d-flex align-items-center gap-3">
+              <div class="text-center px-3">
+                <div class="fw-bold text-danger">27</div>
+                <small class="text-muted">Abr</small>
+              </div>
+              <div>
+                <h6 class="mb-0 fw-bold">GP de Miami</h6>
+                <small class="text-muted">Miami International Autodrome</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body d-flex align-items-center gap-3">
+              <div class="text-center px-3">
+                <div class="fw-bold text-danger">18</div>
+                <small class="text-muted">May</small>
+              </div>
+              <div>
+                <h6 class="mb-0 fw-bold">GP de Emilia-Romaña</h6>
+                <small class="text-muted">Autodromo Enzo e Dino Ferrari</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body d-flex align-items-center gap-3">
+              <div class="text-center px-3">
+                <div class="fw-bold text-danger">25</div>
+                <small class="text-muted">May</small>
+              </div>
+              <div>
+                <h6 class="mb-0 fw-bold">GP de Mónaco</h6>
+                <small class="text-muted">Circuit de Monaco</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════ NOTICIAS ════════════════════════════════════ -->
+  <section id="noticias" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-1">Últimas Noticias</h2>
+      <p class="text-muted mb-4">Lo más reciente del mundo de la F1</p>
+
+      <div class="row g-4">
+
+        <div class="col-lg-6">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex gap-2 mb-2">
+                <span class="badge bg-danger">Última Hora</span>
+                <span class="badge bg-light text-muted border">22 Mar 2025</span>
+              </div>
+              <h5 class="card-title fw-bold">Hamilton impresiona en sus primeros tests con Ferrari</h5>
+              <p class="card-text text-muted">
+                El heptacampeón del mundo se adaptó rápidamente al SF-25 durante los
+                entrenamientos en Baréin, mostrando un ritmo inesperadamente competitivo
+                en su debut con la Scuderia.
+              </p>
+            </div>
+            <div class="card-footer text-muted small">
+              <i class="bi bi-clock me-1"></i>Hace 3 horas · Por F1 World
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex gap-2 mb-2">
+                <span class="badge bg-primary">Técnico</span>
+                <span class="badge bg-light text-muted border">20 Mar 2025</span>
+              </div>
+              <h5 class="card-title fw-bold">Red Bull presenta mejoras aerodinámicas para Baréin</h5>
+              <p class="card-text text-muted">
+                La escudería austriaca llegará al segundo Gran Premio de la temporada con
+                un importante paquete de actualizaciones en el fondo plano y los
+                deflectores laterales del RB21.
+              </p>
+            </div>
+            <div class="card-footer text-muted small">
+              <i class="bi bi-clock me-1"></i>Hace 2 días · Por F1 World
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex gap-2 mb-2">
+                <span class="badge bg-warning text-dark">McLaren</span>
+              </div>
+              <h5 class="card-title fw-bold">Norris firma un nuevo contrato multianual con McLaren</h5>
+              <p class="card-text text-muted small">
+                El piloto británico se comprometió con la escudería de Woking hasta 2028,
+                reforzando su apuesta por el proyecto papaya.
+              </p>
+            </div>
+            <div class="card-footer text-muted small">
+              <i class="bi bi-clock me-1"></i>Hace 5 días
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex gap-2 mb-2">
+                <span class="badge bg-success">Circuito</span>
+              </div>
+              <h5 class="card-title fw-bold">Mónaco confirma su permanencia en el calendario hasta 2031</h5>
+              <p class="card-text text-muted small">
+                La FIA y el ACM alcanzaron un acuerdo que garantiza la continuidad del Gran
+                Premio más glamuroso del calendario.
+              </p>
+            </div>
+            <div class="card-footer text-muted small">
+              <i class="bi bi-clock me-1"></i>Hace 1 semana
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex gap-2 mb-2">
+                <span class="badge bg-secondary">Reglamento</span>
+              </div>
+              <h5 class="card-title fw-bold">La FIA presenta el borrador del reglamento 2026</h5>
+              <p class="card-text text-muted small">
+                Los nuevos monoplazas serán más pequeños, más ligeros y contarán con
+                mayor recuperación de energía eléctrica.
+              </p>
+            </div>
+            <div class="card-footer text-muted small">
+              <i class="bi bi-clock me-1"></i>Hace 1 semana
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════ HISTORIA ════════════════════════════════════ -->
+  <section id="historia" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="fw-bold mb-1">Historia de la Fórmula 1</h2>
+      <p class="text-muted mb-5">Los momentos que definieron el deporte</p>
+
+      <div class="row">
+        <div class="col-lg-10 mx-auto">
+
+          <ul class="list-unstyled">
+
+            <li class="d-flex gap-4 mb-5">
+              <div class="text-center">
+                <div class="badge bg-danger fs-6 px-3 py-2">1950</div>
+                <div class="border-start border-secondary mx-auto mt-2" style="width:1px; height:40px;"></div>
+              </div>
+              <div>
+                <h5 class="fw-bold">Primer Gran Premio Oficial</h5>
+                <p class="text-muted">El 13 de mayo de 1950 se disputó el primer Gran Premio del Campeonato del Mundo de Fórmula 1 en el circuito de Silverstone. Nino Farina (Alfa Romeo) ganó la carrera y el primer campeonato de la historia.</p>
+              </div>
+            </li>
+
+            <li class="d-flex gap-4 mb-5">
+              <div class="text-center">
+                <div class="badge bg-danger fs-6 px-3 py-2">1976</div>
+                <div class="border-start border-secondary mx-auto mt-2" style="width:1px; height:40px;"></div>
+              </div>
+              <div>
+                <h5 class="fw-bold">Hunt vs. Lauda — La Rivalidad Legendaria</h5>
+                <p class="text-muted">James Hunt y Niki Lauda protagonizaron uno de los duelos más épicos de la historia. El accidente de Lauda en el Nürburgring y su milagrosa recuperación forman parte de la leyenda del deporte.</p>
+              </div>
+            </li>
+
+            <li class="d-flex gap-4 mb-5">
+              <div class="text-center">
+                <div class="badge bg-danger fs-6 px-3 py-2">1994</div>
+                <div class="border-start border-secondary mx-auto mt-2" style="width:1px; height:40px;"></div>
+              </div>
+              <div>
+                <h5 class="fw-bold">El Trágico GP de San Marino</h5>
+                <p class="text-muted">Ayrton Senna falleció en Imola, marcando un antes y un después en la seguridad del automovilismo. Su legado transformó para siempre las normas de protección de los pilotos.</p>
+              </div>
+            </li>
+
+            <li class="d-flex gap-4 mb-5">
+              <div class="text-center">
+                <div class="badge bg-danger fs-6 px-3 py-2">2000</div>
+                <div class="border-start border-secondary mx-auto mt-2" style="width:1px; height:40px;"></div>
+              </div>
+              <div>
+                <h5 class="fw-bold">La Era Schumacher</h5>
+                <p class="text-muted">Michael Schumacher dominó el deporte ganando 5 campeonatos consecutivos entre 2000 y 2004 con Ferrari, estableciendo récords que parecían imbatibles y elevando el deporte a una nueva dimensión.</p>
+              </div>
+            </li>
+
+            <li class="d-flex gap-4">
+              <div class="text-center">
+                <div class="badge bg-danger fs-6 px-3 py-2">2020</div>
+              </div>
+              <div>
+                <h5 class="fw-bold">Hamilton Iguala el Récord Histórico</h5>
+                <p class="text-muted">Lewis Hamilton igualó los 7 títulos mundiales de Schumacher convirtiéndose en el piloto más exitoso de la historia del deporte. Ese año también estableció el récord de 103 victorias.</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════ FOOTER ════════════════════════════════════ -->
+  <footer class="bg-black text-white py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-4">
+          <h5 class="fw-bold mb-3"><img src="img/png-transparent-2018-fia-formula-one-world-championship-abu-dhabi-grand-prix-mclaren-formula-two-logo-formula-one-logo-angle-text-sport.png" width="100" height="70" class="bg-white p-2 rounded"></a>    F1 World</h5>
+          <p class="text-muted small">
+            Tu fuente de referencia sobre el Campeonato del Mundo de Fórmula 1.
+            Clasificaciones, noticias, historia y mucho más.
+          </p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="text-white fs-5"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="text-white fs-5"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white fs-5"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="text-white fs-5"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3 text-danger">Secciones</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#clasificacion" class="text-muted text-decoration-none">Clasificación</a></li>
+            <li><a href="#equipos" class="text-muted text-decoration-none">Equipos</a></li>
+            <li><a href="#pilotos" class="text-muted text-decoration-none">Pilotos</a></li>
+            <li><a href="#calendario" class="text-muted text-decoration-none">Calendario</a></li>
+            <li><a href="#historia" class="text-muted text-decoration-none">Historia</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3 text-danger">Equipos</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#" class="text-muted text-decoration-none">Ferrari</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Red Bull</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">McLaren</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Mercedes</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Aston Martin</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h6 class="fw-bold mb-3 text-danger">Newsletter</h6>
+          <p class="text-muted small">Recibe las últimas noticias directamente en tu correo.</p>
+          <div class="input-group">
+            <input type="email" class="form-control form-control-sm" placeholder="tu@email.com" />
+            <button class="btn btn-danger btn-sm">Suscribirse</button>
+          </div>
+        </div>
+
+      </div>
+
+      <hr class="border-secondary mt-4" />
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <small class="text-muted">© 2025 F1 World. Todos los derechos reservados.</small>
+        <small class="text-muted">Hecho con <i class="bi bi-heart-fill text-danger"></i> para los fanáticos de la F1</small>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
